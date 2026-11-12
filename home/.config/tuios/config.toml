@@ -41,6 +41,9 @@ show_cpu = true
 show_ram = true
 dock_mode_pill = "tiling"
 window_title_position = "top"
+clock_format = "Mon 03:04 PM"
+dock_compact = false
+animation_speed = 250 # 2.5x; range 25-400, 0 = default 100; motion = "none" kills animations
 
 [keybindings]
 leader_key = ""
@@ -220,3 +223,6 @@ enabled = false
 
 [agents]
 enabled = true
+
+[dock]
+right = ["transfers", "copy-help", "cpu", "ram", "clock", "session-controls", "notifications"]
